@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Bella Vista Restaurant - Catalogue</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+<div id="site-header">
+<h1>Bella Vista Restaurant</h1>
+<p>Fine Food. Fast Ordering. Zero Fuss.</p>
+</div>
+
+<ul class="navbar">
+<li><a href="index.html">Home</a></li>
+<li><a href="login.html">Login</a></li>
+<li><a href="catalogue.html" class="current-page">Catalogue</a></li>
+<li><a href="register.html">Register</a></li>
+</ul>
+
+<div class="page-content">
+
+<h2 class="section-title">Our Menu Catalogue</h2>
+<p class="required-note">Enter the quantity for each dish you would like, then click Place Order.</p>
+
+<form method="POST" action="catalogue.html" target="_self">
+
+<table class="menu-table">
+<caption>Starters</caption>
+<tr>
+<th>Item</th>
+<th>Description</th>
+<th>Price</th>
+<th>Quantity</th>
+</tr>
+<tr>
+<td>Garlic Bread</td>
+<td>Toasted baguette with garlic butter and herbs.</td>
+<td class="item-price">$3.99</td>
+<td class="qty-input"><input class="qty-box" type="number" name="qty_garlic_bread" value="0" min="0" max="10" step="1"></td>
+</tr>
+<tr>
+<td>Tomato Soup</td>
+<td>Slow simmered tomato soup finished with fresh cream.</td>
+<td class="item-price">$4.49</td>
+<td class="qty-input"><input class="qty-box" type="number" name="qty_tomato_soup" value="0" min="0" max="10" step="1"></td>
+</tr>
+</table>
+
+<table class="menu-table">
+<caption>Main Course</caption>
+<tr>
+<th>Item</th>
+<th>Description</th>
+<th>Price</th>
+<th>Quantity</th>
+</tr>
+<tr>
+<td>Margherita Pizza</td>
+<td>Classic pizza topped with tomato, mozzarella and basil.</td>
+<td class="item-price">$8.99</td>
+<td class="qty-input"><input class="qty-box" type="number" name="qty_margherita" value="0" min="0" max="10" step="1"></td>
+</tr>
+<tr>
+<td>Grilled Chicken</td>
+<td>Herb marinated chicken breast, grilled and served with veggies.</td>
+<td class="item-price">$10.49</td>
+<td class="qty-input"><input class="qty-box" type="number" name="qty_chicken" value="0" min="0" max="10" step="1"></td>
+</tr>
+<tr>
+<td colspan="2"><b>Chef's Special: </b>Seafood Pasta &mdash; linguine tossed with shrimp, garlic and white wine sauce.</td>
+<td class="item-price">$12.99</td>
+<td class="qty-input"><input class="qty-box" type="number" name="qty_seafood_pasta" value="0" min="0" max="10" step="1"></td>
+</tr>
+</table>
+
+<table class="menu-table">
+<caption>Desserts</caption>
+<tr>
+<th>Item</th>
+<th>Description</th>
+<th>Price</th>
+<th>Quantity</th>
+</tr>
+<tr>
+<td>Chocolate Cake</td>
+<td>Rich and moist chocolate cake with a warm fudge center.</td>
+<td class="item-price">$5.49</td>
+<td class="qty-input"><input class="qty-box" type="number" name="qty_choc_cake" value="0" min="0" max="10" step="1"></td>
+</tr>
+<tr>
+<td>Vanilla Ice Cream</td>
+<td>Two scoops of classic vanilla ice cream.</td>
+<td class="item-price">$3.49</td>
+<td class="qty-input"><input class="qty-box" type="number" name="qty_ice_cream" value="0" min="0" max="10" step="1"></td>
+</tr>
+</table>
+
+<table class="menu-table">
+<caption>Beverages</caption>
+<tr>
+<th>Item</th>
+<th>Description</th>
+<th>Price</th>
+<th>Quantity</th>
+</tr>
+<tr>
+<td>Fresh Lime Soda</td>
+<td>Refreshing lime soda, sweet or salted.</td>
+<td class="item-price">$2.49</td>
+<td class="qty-input"><input class="qty-box" type="number" name="qty_lime_soda" value="0" min="0" max="10" step="1"></td>
+</tr>
+<tr>
+<td>Cold Coffee</td>
+<td>Chilled coffee blended with milk and ice cream.</td>
+<td class="item-price">$3.99</td>
+<td class="qty-input"><input class="qty-box" type="number" name="qty_cold_coffee" value="0" min="0" max="10" step="1"></td>
+</tr>
+</table>
+
+<p style="text-align:center;">
+<input class="btn-submit" type="submit" value="Place Order">
+<input class="btn-reset" type="reset" value="Clear All">
+</p>
+
+</form>
+
+</div>
+
+<div id="site-footer">
+<p><b>Bella Vista Restaurant</b></p>
+<p>123 Main Street, Panvel, Maharashtra | Open 11:00 AM &ndash; 11:00 PM</p>
+<p><a href="index.html">Home</a> &nbsp;|&nbsp; <a href="login.html">Login</a> &nbsp;|&nbsp; <a href="catalogue.html">Catalogue</a> &nbsp;|&nbsp; <a href="register.html">Register</a></p>
+<p>&copy; 2026 Bella Vista Restaurant. All rights reserved.</p>
+</div>
+
+</body>
+</html>
